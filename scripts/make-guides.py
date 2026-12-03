@@ -26,7 +26,7 @@ GUIDES = [
             ('h2', 'Printeri'),
             ('p', 'Një printer termik standard 58 ose 80 mm (ESC/POS), me USB, rrjet ose Bluetooth. Kuponi mund të shfaqet edhe në ekran me kodin QR, që klienti ta skanojë.'),
             ('h2', 'Çfarë bëjmë ne'),
-            ('p', 'E instalojmë FiskOne, e lidhim arkën me ATK-në, i fusim produktet (edhe nga Excel) dhe ju trajnojmë. Pas kësaj, shitja e parë merr pak sekonda.'),
+            ('p', 'FiskOne instalohet me pak klikime, dhe ne jemi me ju online në çdo hap: e lidhim arkën me ATK-në, i fusim produktet (edhe nga Excel) dhe ju trajnojmë. Pas kësaj, shitja e parë merr pak sekonda. Nëse dëshironi një teknik në lokal, kjo paguhet veçmas.'),
         ],
     },
     {

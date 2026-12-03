@@ -10,7 +10,7 @@ Spark plan.
 - `partials/header.html`, `partials/footer.html`: written once, put into every page at build time
   (`<!--#header-->`, `<!--#footer-->`, see `vite.config.ts`).
 - Guides: edit the articles in `scripts/make-guides.py`, then `python scripts/make-guides.py`.
-- Prices (100 € per business, 30 € per till, per year): `PRICE_BUSINESS` / `PRICE_TILL` in `src/main.ts`
+- Price (130 € per fiscal till per year, everything included): `PRICE_TILL` in `src/main.ts`
   and the texts that state them.
 - `src/i18n.ts`, `src/i18n-pages.ts`: Serbian and English texts (same keys as `data-i18n` in the HTML).
 - `src/main.ts`: language switch, form checks, sending to Firestore (loaded only on send).

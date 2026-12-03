@@ -12,10 +12,9 @@ let lang: Lang = 'sq';
 const page = document.documentElement.dataset['page'] ?? 'home';
 const sqTitle = document.title;
 
-// ── Prices: 100 € per year for the business + 30 € per year for each till (in cents) ──
+// ── Price: 130 € per year for each fiscal till, everything included (in cents) ──
 
-const PRICE_BUSINESS = 10_000;
-const PRICE_TILL = 3_000;
+const PRICE_TILL = 13_000;
 const MAX_TILLS = 50;
 let tills = 1;
 
@@ -29,13 +28,13 @@ function euro(cents: number): string {
 }
 
 function renderPrices(): void {
-  const total = PRICE_BUSINESS + tills * PRICE_TILL;
+  const total = tills * PRICE_TILL;
   const set = (id: string, value: string) => {
     const el = document.getElementById(id);
     if (el) el.textContent = value;
   };
   set('calc-count', String(tills));
-  set('calc-formula', `${euro(PRICE_BUSINESS)} + ${tills} × ${euro(PRICE_TILL)}`);
+  set('calc-formula', `${tills} × ${euro(PRICE_TILL)}`);
   set('calc-total', euro(total));
   set('calc-month', euro(Math.round(total / 12)));
   for (const el of document.querySelectorAll<HTMLElement>('[data-cents]')) el.textContent = euro(Number(el.dataset['cents']));

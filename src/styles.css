@@ -249,6 +249,11 @@ h3 {
   margin-left: auto;
 }
 
+/* The same width in every language (Kyçu, Prijava, Sign in), so switching does not move the header. */
+.top__signin {
+  min-width: 84px;
+}
+
 .lang {
   display: inline-flex;
   padding: 3px;
@@ -277,7 +282,7 @@ h3 {
   box-shadow: 0 1px 2px rgb(8 28 45 / 0.12);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 960px) {
   .nav {
     display: none;
   }
@@ -745,7 +750,6 @@ h3 {
 
 .price-cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
   gap: 20px;
 }
 
@@ -771,6 +775,13 @@ h3 {
   font-weight: 800;
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
+}
+
+.price-card__note {
+  margin-top: 12px !important;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
 }
 
 .price-card__amount small {
@@ -877,12 +888,6 @@ h3 {
 
 @media (max-width: 900px) {
   .pricing {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 560px) {
-  .price-cards {
     grid-template-columns: 1fr;
   }
 }
@@ -1131,13 +1136,13 @@ details p {
   margin-top: 8px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 960px) {
   .menu-btn {
     display: block;
   }
 }
 
-@media (min-width: 901px) {
+@media (min-width: 961px) {
   .mobile-nav {
     display: none !important;
   }
