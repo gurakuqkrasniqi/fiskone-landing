@@ -12,9 +12,19 @@ const pages = Object.fromEntries(
   ].map((f) => [f.replace(/\.html$/, '').replace('/', '-'), resolve(root, f)]),
 );
 
+/**
+ * Where "Kyçu" leads: the back office (ADR 0062). The dev server points at the local back
+ * office (port 4300); FISKONE_APP_URL overrides both.
+ */
+function appUrl(command: 'serve' | 'build'): string {
+  const url = process.env['FISKONE_APP_URL'] ?? (command === 'serve' ? 'http://localhost:4300' : 'https://app.fiskone.com');
+  if (!/^https?:\/\/[^\s"'<>]+$/.test(url)) throw new Error(`FISKONE_APP_URL must be an http(s) address, got "${url}"`);
+  return url.replace(/\/+$/, '');
+}
+
 /** The shared header and footer, written once in partials/, put into every page. */
-function partials(): Plugin {
-  const read = (name: string) => readFileSync(resolve(root, 'partials', `${name}.html`), 'utf8');
+function partials(app: string): Plugin {
+  const read = (name: string) => readFileSync(resolve(root, 'partials', `${name}.html`), 'utf8').replaceAll('%APP_URL%', app);
   return {
     name: 'fiskone-partials',
     // 'pre': before Vite processes the page, so the script in the footer gets bundled.
@@ -50,12 +60,12 @@ function cleanUrls(): Plugin {
   };
 }
 
-export default defineConfig({
-  plugins: [partials(), cleanUrls()],
+export default defineConfig(({ command }) => ({
+  plugins: [partials(appUrl(command)), cleanUrls()],
   build: {
-    // No assets inlined as data: URLs (fonts, images): the Content Security Policy in
-    // firebase.json allows fonts and scripts from this site only.
+    // No assets inlined as data: URLs (fonts, images): the Content Security Policy
+    // (firebase.json) allows fonts and scripts from this site only.
     assetsInlineLimit: 0,
     rollupOptions: { input: pages },
   },
-});
+}));
