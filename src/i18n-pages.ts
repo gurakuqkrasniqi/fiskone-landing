@@ -169,7 +169,7 @@ export const srPages: Texts = {
   'c.q2': 'Šta se računa kao kasa?',
   'c.a2': 'Svaki računar, tablet ili telefon koji izdaje fiskalne račune. Za svaku kasu PAK izdaje poseban sertifikat.',
   'c.q3': 'Da li se plaća instalacija ili održavanje?',
-  'c.a3': 'Instalacija na daljinu je uključena: aplikacija kase se instalira u nekoliko klikova, a mi smo uz vas uživo u svakom koraku dok kasa ne bude spremna za prodaju. Podrška, obuka na daljinu i ažuriranja su takođe uključeni, bez naknade za održavanje. Ako želite da tehničar dođe u vaš objekat, to se plaća posebno, a cenu vam kažemo unapred.',
+  'c.a3': 'Instalacija na daljinu je uključena: aplikacija kase se instalira u nekoliko klikova, a mi smo uz vas uživo u svakom koraku dok kasa ne bude spremna za prodaju. Podrška, obuka na daljinu i ažuriranja su takođe uključeni, bez naknade za održavanje. Ako više volite da dođemo i u vaš objekat, pišite nam i zajedno ćemo naći rešenje koje vam odgovara.',
   'c.q4': 'Kako da kasnije dodam kasu?',
   'c.a4': 'Kad god želite: pišite nam, i nova kasa se dodaje za 130 € godišnje.',
   // Download
@@ -376,7 +376,7 @@ export const enPages: Texts = {
   'c.q2': 'What counts as a till?',
   'c.a2': 'Every computer, tablet or phone that issues fiscal receipts. ATK issues a separate certificate for each till.',
   'c.q3': 'Do I pay for installation or maintenance?',
-  'c.a3': 'Online installation is included: the till app installs in a few clicks, and we are with you live at every step until the till is ready to sell. Support, online training and updates are included too, with no maintenance fee. If you would like a technician to come to your premises, that is charged separately, and we tell you the price in advance.',
+  'c.a3': 'Online installation is included: the till app installs in a few clicks, and we are with you live at every step until the till is ready to sell. Support, online training and updates are included too, with no maintenance fee. If you would rather we came to your premises as well, write to us and together we will find what suits you best.',
   'c.q4': 'How do I add a till later?',
   'c.a4': 'Whenever you like: write to us, and the new till is added for €130 per year.',
   'd.title': 'FiskOne on your computer and phone',
