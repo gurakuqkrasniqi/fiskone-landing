@@ -1,6 +1,5 @@
-// app.fiskone.com: the back office's sign-in form, in the back office's look. Sign-in is
-// not open yet, so the form is only checked here: nothing is sent (the site's Content
-// Security Policy blocks every request and form post as well, see firebase.json).
+// fiskone.com/kycu: the back office's sign-in form, in the back office's look. Sign-in is
+// not open yet, so the form is only checked here and sent nowhere.
 import '@fontsource-variable/manrope';
 import './styles.css';
 
