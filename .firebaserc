@@ -1,5 +1,18 @@
 {
   "projects": {
     "default": "fiskone-landing"
-  }
+  },
+  "targets": {
+    "fiskone-landing": {
+      "hosting": {
+        "landing": [
+          "fiskone-landing"
+        ],
+        "app": [
+          "fiskone-app"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }

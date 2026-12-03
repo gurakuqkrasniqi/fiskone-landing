@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FiskOne Zyra</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+  </head>
+  <body>
+    <main class="login">
+      <!-- The back office's brand: navy tile on light, white tile on dark (ui-theme/brand). -->
+      <span class="login__brand">
+        <img class="login__mark theme-light-only" src="/icon.svg" alt="" width="40" height="40" />
+        <img class="login__mark theme-dark-only" src="/icon-dark.svg" alt="" width="40" height="40" />
+        <span class="login__name">FiskOne<small data-i18n="section">Zyra</small></span>
+      </span>
+
+      <section class="card" aria-labelledby="login-title">
+        <h1 class="card__title" id="login-title" data-i18n="title">Hyni në llogarinë tuaj</h1>
+        <p class="note" data-i18n="intro">Zyra e FiskOne: produktet, stafi, degët dhe raportet.</p>
+
+        <!-- Sign-in is not open yet: the form is checked here and sent nowhere. -->
+        <form class="form" id="login-form" novalidate>
+          <label class="field">
+            <span data-i18n="email">Email</span>
+            <input id="email" name="email" type="email" autocomplete="username" inputmode="email" required aria-describedby="email-error" />
+            <span class="field__error" id="email-error" role="alert"></span>
+          </label>
+
+          <label class="field">
+            <span data-i18n="password">Fjalëkalimi</span>
+            <span class="password">
+              <input id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="password-error" />
+              <button class="password__toggle" id="password-toggle" type="button" aria-pressed="false" data-i18n="show">Shfaq</button>
+            </span>
+            <span class="field__error" id="password-error" role="alert"></span>
+          </label>
+
+          <button class="button button--primary button--block" type="submit" data-i18n="signIn">Hyr</button>
+        </form>
+      </section>
+
+      <div class="segmented login__langs" role="group" aria-label="Gjuha" data-i18n-attr="aria-label:language">
+        <button class="segmented__option" type="button" data-lang="sq">Shqip</button>
+        <button class="segmented__option" type="button" data-lang="sr-Latn">Srpski</button>
+        <button class="segmented__option" type="button" data-lang="en">English</button>
+      </div>
+
+      <a class="login__back" href="https://fiskone.com/" data-i18n="back">← fiskone.com</a>
+    </main>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>
