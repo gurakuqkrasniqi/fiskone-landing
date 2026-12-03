@@ -58,51 +58,6 @@
   color-scheme: light;
 }
 
-/* Dark: the logo's navy is the page, cards are lifted navy steps (ui-theme dark-tokens). */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --color-teal-100: #145049;
-    --color-gray: #5e7489;
-    --color-gray-300: #2d506d;
-    --color-gray-200: #1f3d56;
-    --color-gray-50: #12304a;
-    --brand-strong: #128478;
-    --brand-deep: #0b5e58;
-    --brand-soft: #0f3a3f;
-    --brand-ring: rgb(46 184 166 / 0.45);
-    --brand-fg-strong: #4fcab9;
-    --brand-fg-deep: #7fdccf;
-    --text: #e6edf2;
-    --text-strong: #f5f7fa;
-    --muted: #a3b3c0;
-    --faint: #8597a6;
-    --bg: #081c2d;
-    --surface: #0e2639;
-    --surface-hover: #14324a;
-    --raised: #24476a;
-    --border: #1f3d56;
-    --border-strong: #2d506d;
-    --danger: #d4444b;
-    --danger-fg: #ff8a85;
-    --shadow-xs: 0 1px 2px rgb(0 0 0 / 0.3);
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 2px 8px rgb(0 0 0 / 0.25);
-    color-scheme: dark;
-  }
-}
-
-/* The logo per theme. */
-@media not (prefers-color-scheme: dark) {
-  .theme-dark-only {
-    display: none !important;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .theme-light-only {
-    display: none !important;
-  }
-}
-
 *,
 *::before,
 *::after {
